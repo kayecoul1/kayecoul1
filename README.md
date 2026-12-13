@@ -2,7 +2,7 @@
 
 Développeur web au Mali. Je construis des applications pour les universités, les organisateurs d’événements et les petites entreprises.
 
-[Découvrir mon portfolio](http://kayecoul.me/)
+[Découvrir mon portfolio](https://kayecoul.me/)
 
 ## Projets
 
